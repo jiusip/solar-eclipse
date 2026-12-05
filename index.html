@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar Eclipse — Narrative Prototype</title>
+  <script type="module" crossorigin src="/solar-eclipse/assets/index-BuhstunD.js"></script>
+  <link rel="stylesheet" crossorigin href="/solar-eclipse/assets/index-B_AjlwHg.css">
+</head>
+<body data-phase="opening">
+  <main>
+    <section id="opening" aria-label="Opening">
+      <div class="eclipse-image" id="opening-eclipse"><div class="corona"></div><div class="dark-moon"></div></div>
+      <div class="opening-copy"><h1>The Moon orbits Earth every month.<br>Why isn’t there a solar eclipse every month?</h1><button id="explore">Explore</button></div>
+    </section>
+    <div id="stage" aria-label="Three dimensional Sun, Earth and Moon model. Use the timeline below as a keyboard alternative to dragging the Moon.">
+      <small id="continue-cue" hidden>Click anywhere to continue</small>
+      <div id="time-info" hidden><strong id="day-count"></strong><span id="day-direction"></span><small>1 lunar month ≈ 29.5 days</small></div>
+      <div id="science" role="status" aria-live="polite">
+        <div id="new-moon"></div><p id="beat-caption"></p>
+        <small id="plane-key" hidden><i></i>Lunar orbit <i></i>Earth’s orbital plane · Tilt exaggerated</small>
+      </div>
+      <div id="body-intro" hidden><strong></strong><span></span></div>
+      <p id="discovery" hidden></p>
+      <p id="orbit-caption" hidden>This is the Moon’s orbital path around Earth.</p>
+      <svg id="lens-connector" aria-hidden="true"><line /></svg>
+      <div id="earth-lens" aria-hidden="true">
+        <div class="lens-disks"><div class="lens-sun"></div><div class="lens-moon"></div></div>
+        <span>VIEW FROM EARTH</span>
+      </div>
+    </div>
+    <div id="scale-comparison" role="dialog" aria-modal="true" aria-label="True Scale comparison" inert><div class="scale-title"><small data-size>SIZE TO SCALE</small><small data-distance>SIZE &amp; DISTANCE TO SCALE</small><h2 data-size>How can the Moon cover something<br>as large as the Sun?</h2><h2 data-distance>Distance changes how<br>big things appear.</h2></div><svg class="size-bodies" role="img" aria-label="Relative sizes of the Sun, Mercury, Venus, Earth and Moon"><circle fill="#eed4a0"/><text>Sun</text><circle fill="#d6cec4"/><circle fill="#e2cdad"/><circle fill="#7399ad"/><text>Earth</text><circle fill="#c7cbd0"/><text>Moon</text><g id="dimension"><path/><text text-anchor="middle">150 million km</text></g></svg><div class="scale-conclusion"><p data-size>The Sun is about <strong>400 times wider</strong> than the Moon.</p><p data-distance>The Sun is also about <strong>400 times farther away.</strong><br>That's why they appear similar in size in our sky.</p></div><nav aria-label="Scale comparison"><button id="scale-left"><span data-size>← Back to exploration</span><span data-distance>← Compare sizes</span></button><button id="scale-right"><span data-size>But how far away is the Sun? →</span><span data-distance>Back to exploration →</span></button></nav></div>
+    <footer>
+      <div class="scale-row">
+        <p id="scale-question">How can the Moon cover something as large as the Sun?</p>
+        <button id="replay" hidden>Replay</button><button id="true-scale" type="button">Explore True Scale</button>
+      </div>
+      <div class="time-row">
+        <button id="play" type="button" aria-label="Play simulation">Play</button>
+        <div class="timeline">
+          <div class="ticks" aria-hidden="true"><span data-cycle="-3">−3 months</span><span data-cycle="-2">−2 months</span><span data-cycle="-1">−1 month</span><span data-cycle="0">Eclipse</span><span data-cycle="1">+1 month</span><span data-cycle="2">+2 months</span></div>
+          <input id="timeline" type="range" step="any" aria-label="Time relative to this eclipse" />
+
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
