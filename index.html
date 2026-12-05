@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Solar Eclipse — Narrative Prototype</title>
-  <script type="module" crossorigin src="/solar-eclipse/assets/index-BuhstunD.js"></script>
-  <link rel="stylesheet" crossorigin href="/solar-eclipse/assets/index-B_AjlwHg.css">
+  <title>Solar Eclipse</title>
+  <script type="module" crossorigin src="/solar-eclipse/assets/index-BBfAQ1xC.js"></script>
+  <link rel="stylesheet" crossorigin href="/solar-eclipse/assets/index-CDyPetk3.css">
 </head>
 <body data-phase="opening">
   <main>
@@ -30,6 +30,15 @@
       </div>
     </div>
     <div id="scale-comparison" role="dialog" aria-modal="true" aria-label="True Scale comparison" inert><div class="scale-title"><small data-size>SIZE TO SCALE</small><small data-distance>SIZE &amp; DISTANCE TO SCALE</small><h2 data-size>How can the Moon cover something<br>as large as the Sun?</h2><h2 data-distance>Distance changes how<br>big things appear.</h2></div><svg class="size-bodies" role="img" aria-label="Relative sizes of the Sun, Mercury, Venus, Earth and Moon"><circle fill="#eed4a0"/><text>Sun</text><circle fill="#d6cec4"/><circle fill="#e2cdad"/><circle fill="#7399ad"/><text>Earth</text><circle fill="#c7cbd0"/><text>Moon</text><g id="dimension"><path/><text text-anchor="middle">150 million km</text></g></svg><div class="scale-conclusion"><p data-size>The Sun is about <strong>400 times wider</strong> than the Moon.</p><p data-distance>The Sun is also about <strong>400 times farther away.</strong><br>That's why they appear similar in size in our sky.</p></div><nav aria-label="Scale comparison"><button id="scale-left"><span data-size>← Back to exploration</span><span data-distance>← Compare sizes</span></button><button id="scale-right"><span data-size>But how far away is the Sun? →</span><span data-distance>Back to exploration →</span></button></nav></div>
+    <button id="about-link" type="button" aria-haspopup="dialog" inert>About ↗</button>
+    <section id="about-popup" role="dialog" aria-modal="true" aria-labelledby="about-title" inert>
+      <button id="about-close" type="button" aria-label="Close About">×</button>
+      <h2 id="about-title">About</h2>
+      <p>An interactive exploration of the science behind solar eclipses. Move through time, follow the Moon's orbit, and discover why a solar eclipse only happens when the conditions are right.</p>
+      <p class="credit">Designed and developed by Joyce Pei.</p>
+      <h2>Resources</h2>
+      <ul id="resources"></ul>
+    </section>
     <footer>
       <div class="scale-row">
         <p id="scale-question">How can the Moon cover something as large as the Sun?</p>
